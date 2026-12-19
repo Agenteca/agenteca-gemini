@@ -1,0 +1,12 @@
+{
+  "name": "agenteca",
+  "tool": "gemini",
+  "skills": "skills",
+  "manifests": [
+    "gemini-extension.json"
+  ],
+  "mcp": [
+    "gemini-extension.json",
+    "httpUrl"
+  ]
+}

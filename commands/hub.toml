@@ -1,0 +1,4 @@
+description = "Search, inspect, install or update AI agent packages from the Agenteca catalog"
+prompt = """
+Use the `hub` skill of the Agenteca extension to handle this request: {{args}}
+"""
