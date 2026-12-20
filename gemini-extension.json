@@ -1,6 +1,6 @@
 {
   "name": "agenteca",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search, inspect, install and update AI agent packages (skills, agents, commands, hooks, MCP servers) from the Agenteca catalog. Every change is shown as a plan before anything is written.",
   "mcpServers": {
     "agenteca": {
