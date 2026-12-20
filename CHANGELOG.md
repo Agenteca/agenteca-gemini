@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-20
+
+### Added
+
+- `SECURITY.md`: how to report a vulnerability privately.
+
+### Changed
+
+- The README counts fifteen other coding assistants: Agenteca now also installs into Junie, the coding agent of JetBrains.
+
 ## [0.1.1] - 2026-12-20
 
 ### Changed

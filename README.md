@@ -2,7 +2,7 @@
 
 The Agenteca extension for **Gemini CLI**. It adds the `hub` skill and connects to the hosted Agenteca MCP server, so you can search, inspect, install, update and remove AI agent packages without leaving the tool.
 
-Agenteca is a catalog and manager for agent packages: skills, agents, commands, hooks and MCP servers, installed from git repositories into Gemini CLI and fourteen other coding assistants. Browse the catalog at [agenteca.org](https://agenteca.org).
+Agenteca is a catalog and manager for agent packages: skills, agents, commands, hooks and MCP servers, installed from git repositories into Gemini CLI and fifteen other coding assistants. Browse the catalog at [agenteca.org](https://agenteca.org).
 
 ## Install
 
@@ -49,7 +49,7 @@ Each package is scanned before installation (invisible Unicode, download-and-exe
 
 ## Status
 
-Version 0.1.1. Searching and reading go through `https://agenteca.org/mcp`; installing runs `@agenteca/cli` 0.4.2, which supports Gemini CLI (`--tool gemini`). Checked: the manifests follow the Gemini CLI documentation of 2026-12-19, and `scripts/validate.mjs` passes. Not checked: Gemini CLI was not installed on the development machine, so loading the plugin and calling the skill have not been tried in the tool.
+Version 0.1.2. Searching and reading go through `https://agenteca.org/mcp`; installing runs `@agenteca/cli` 0.4.2, which supports Gemini CLI (`--tool gemini`). Checked: the manifests follow the Gemini CLI documentation of 2026-12-19, and `scripts/validate.mjs` passes. Not checked: Gemini CLI was not installed on the development machine, so loading the plugin and calling the skill have not been tried in the tool.
 
 ## Development
 
